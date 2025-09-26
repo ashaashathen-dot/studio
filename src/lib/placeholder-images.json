@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "earbud-1",
+      "description": "A pair of sleek black wireless earbuds in their charging case.",
+      "imageUrl": "https://images.unsplash.com/photo-1648447270055-7b5a15d3c3c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmxhY2slMjBlYXJidWRzfGVufDB8fHx8MTc1ODg4MTg5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black earbuds"
+    },
+    {
+      "id": "earbud-2",
+      "description": "White wireless earbuds with a minimalist design.",
+      "imageUrl": "https://images.unsplash.com/photo-1755182529034-189a6051faae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMGVhcmJ1ZHN8ZW58MHx8fHwxNzU4ODcxNjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white earbuds"
+    },
+    {
+      "id": "earbud-3",
+      "description": "Gaming earbuds with a neon green accent light.",
+      "imageUrl": "https://images.unsplash.com/photo-1583845469646-1c2ecd9726b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2FtaW5nJTIwZWFyYnVkc3xlbnwwfHx8fDE3NTg4NzE2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming earbuds"
+    },
+    {
+      "id": "earbud-4",
+      "description": "Compact and stylish earbuds in a metallic rose gold finish.",
+      "imageUrl": "https://images.unsplash.com/photo-1524835391568-32c8f7016d73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb3NlJTIwZ29sZHxlbnwwfHx8fDE3NTg3NjM5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rose gold"
+    },
+    {
+      "id": "earbud-5",
+      "description": "Professional-grade studio monitor earbuds.",
+      "imageUrl": "https://images.unsplash.com/photo-1621570552713-25f3cfea3f41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkaW8lMjBlYXJidWRzfGVufDB8fHx8MTc1ODg4MTg5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "studio earbuds"
+    },
+    {
+      "id": "earbud-6",
+      "description": "Vibrant blue earbuds for an active lifestyle.",
+      "imageUrl": "https://images.unsplash.com/photo-1635186238046-40771478f17e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwZWFyYnVkc3xlbnwwfHx8fDE3NTg4ODE4OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue earbuds"
+    },
+    {
+      "id": "earbud-7",
+      "description": "Over-ear hook sport earbuds in black.",
+      "imageUrl": "https://images.unsplash.com/photo-1757041036433-e26807bda7be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcG9ydCUyMGVhcmJ1ZHN8ZW58MHx8fHwxNzU4ODgxODk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sport earbuds"
+    },
+    {
+      "id": "earbud-8",
+      "description": "Budget-friendly wired earbuds with a simple design.",
+      "imageUrl": "https://images.unsplash.com/photo-1618382521478-a0bfaf1a7604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aXJlZCUyMGVhcmJ1ZHN8ZW58MHx8fHwxNzU4ODgxODk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wired earbuds"
+    }
+  ]
 }
